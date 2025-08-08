@@ -1,0 +1,21 @@
+# Ignore build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Rider/VS Code/VS folders
+.vscode/
+.idea/
+.vs/
+
+# Temporary files
+*.log
+*.tmp
+*.vsidx
+
+# OS files
+.DS_Store
+Thumbs.db
